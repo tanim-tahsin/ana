@@ -1,0 +1,560 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Ana 🐼💕</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #ff8fab;
+  --light: #fff0f4;
+  --dark: #49313c;
+  --red: #ff557b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg,#fff0f4,#ffe0eb,#fff5f7);
+  color: var(--dark);
+  font-family: 'Quicksand', sans-serif;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.background-hearts {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bg-heart {
+  position: absolute;
+  bottom: -40px;
+  color: #ff9db8;
+  opacity: .5;
+  animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+  padding: 42px 25px;
+  background: rgba(255,255,255,.78);
+  border: 2px solid white;
+  border-radius: 32px;
+  box-shadow: 0 20px 70px rgba(235,107,147,.16);
+  position: relative;
+  animation: appear 1s ease;
+}
+
+@keyframes appear {
+  from {opacity:0; transform:translateY(25px) scale(.97);}
+  to {opacity:1; transform:translateY(0) scale(1);}
+}
+
+.top-tag {
+  display: inline-block;
+  background: #ffe0ea;
+  color: #ed6389;
+  padding: 9px 19px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(36px,8vw,55px);
+  color: #e95d87;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin-top: 12px;
+  font-size: 15px;
+  color: #977582;
+  line-height: 1.8;
+}
+
+/* Panda illustrations */
+
+.panda-area {
+  margin: 24px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.panda {
+  font-size: clamp(65px,15vw,105px);
+  display: inline-block;
+  animation: pandaBounce 2s ease-in-out infinite;
+  filter: drop-shadow(0 8px 5px #ed9ab644);
+}
+
+.panda:nth-child(2) {
+  animation-delay: .4s;
+}
+
+@keyframes pandaBounce {
+  0%,100% {transform:translateY(0) rotate(-4deg);}
+  50% {transform:translateY(-12px) rotate(4deg);}
+}
+
+.heart-between {
+  font-size: 32px;
+  color: #ff5d86;
+  animation: heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+  50% {transform:scale(1.3);}
+}
+
+/* Stickers */
+
+.sticker {
+  position: absolute;
+  font-size: 30px;
+  animation: wiggle 3s infinite;
+}
+
+.sticker.one {top: 30px;left: 25px;}
+.sticker.two {top: 35px;right: 25px;animation-delay:1s;}
+.sticker.three {bottom: 30px;left: 25px;animation-delay:.5s;}
+.sticker.four {bottom: 30px;right: 25px;animation-delay:1.5s;}
+
+@keyframes wiggle {
+  0%,100% {transform:rotate(-10deg);}
+  50% {transform:rotate(10deg) scale(1.15);}
+}
+
+/* Proposal */
+
+.question {
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(23px,5vw,33px);
+  color: #573a47;
+  line-height: 1.45;
+  margin: 20px auto;
+  max-width: 470px;
+}
+
+.question span {
+  color: #f0527d;
+}
+
+.little-text {
+  color: #a98793;
+  font-size: 13px;
+  margin: 15px 0 27px;
+  line-height: 1.8;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 17px;
+  min-height: 65px;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+.yes-btn, .no-btn {
+  padding: 15px 35px;
+  border-radius: 40px;
+  font-size: 16px;
+  font-weight: 700;
+  transition: transform .25s, box-shadow .25s;
+}
+
+.yes-btn {
+  background: linear-gradient(135deg,#ff8fab,#f34f7d);
+  color: white;
+  box-shadow: 0 8px 20px #f77d9e55;
+  position: relative;
+  z-index: 2;
+}
+
+.yes-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 30px #f77d9e77;
+}
+
+.no-btn {
+  background: #eeeeee;
+  color: #888;
+  border: 1px solid #ddd;
+  position: relative;
+  z-index: 3;
+  touch-action: manipulation;
+}
+
+.hint {
+  font-size: 11px;
+  color: #bd94a2;
+  margin-top: 25px;
+}
+
+/* Celebration */
+
+#celebration {
+  display: none;
+  animation: appear 1s ease;
+}
+
+#celebration.show {
+  display: block;
+}
+
+#proposal.hide {
+  display: none;
+}
+
+.celebration-pandas {
+  font-size: clamp(65px,15vw,100px);
+  margin: 22px 0;
+  animation: pandaBounce 1.5s infinite;
+}
+
+.celebration-title {
+  font-family: 'Fredoka', sans-serif;
+  font-size: clamp(37px,8vw,55px);
+  color: #f04d7a;
+}
+
+.celebration-text {
+  font-size: 15px;
+  line-height: 2;
+  color: #8e6675;
+  margin: 20px auto;
+  max-width: 430px;
+}
+
+.love-card {
+  margin: 25px auto 0;
+  background: #fff0f5;
+  border: 1px dashed #f49ab4;
+  padding: 22px;
+  border-radius: 20px;
+  color: #d9567e;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 21px;
+  line-height: 1.6;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 11px;
+  color: #c08e9f;
+  letter-spacing: 1px;
+}
+
+/* Confetti */
+
+.confetti {
+  position: fixed;
+  top: -20px;
+  z-index: 100;
+  pointer-events: none;
+  animation: confettiFall linear forwards;
+}
+
+@keyframes confettiFall {
+  to {
+    transform: translateY(110vh) rotate(900deg);
+    opacity: 0;
+  }
+}
+
+@media(max-width:480px) {
+  .container {
+    padding: 45px 17px;
+    border-radius: 25px;
+  }
+
+  .sticker {font-size:23px;}
+  .sticker.one {left:12px;top:15px;}
+  .sticker.two {right:12px;top:15px;}
+  .sticker.three {left:12px;bottom:15px;}
+  .sticker.four {right:12px;bottom:15px;}
+
+  .yes-btn,.no-btn {
+    padding: 14px 27px;
+    font-size: 14px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="background-hearts" id="backgroundHearts"></div>
+
+<main class="page">
+
+<div class="container">
+
+  <!-- Decorative stickers -->
+  <div class="sticker one">🌷</div>
+  <div class="sticker two">💕</div>
+  <div class="sticker three">🐾</div>
+  <div class="sticker four">✨</div>
+
+  <!-- Proposal screen -->
+
+  <div id="proposal">
+
+    <div class="top-tag">💌 A SPECIAL MESSAGE FOR ANA</div>
+
+    <h1>Hey Ana! 🥺</h1>
+
+    <p class="subtitle">
+      I have something important to ask you...
+      <br>And please don't laugh at me! 🙈
+    </p>
+
+    <div class="panda-area">
+      <div class="panda">🐼</div>
+      <div class="heart-between">💗</div>
+      <div class="panda">🐼</div>
+    </div>
+
+    <div class="question">
+      Will you be the <span>mother of my future little pandas?</span> 🐼
+    </div>
+
+    <p class="little-text">
+      I promise to give you unlimited hugs,
+      silly jokes, and all my love. ❤️
+      <br>
+      So... what do you say?
+    </p>
+
+    <div class="buttons" id="buttonArea">
+      <button class="yes-btn" onclick="sayYes()">
+        YESSS! 💖
+      </button>
+
+      <button class="no-btn" id="noBtn">
+        NO 🙈
+      </button>
+    </div>
+
+    <p class="hint">
+      Psst... the little panda is waiting for your answer 🐼
+    </p>
+
+  </div>
+
+  <!-- YES celebration -->
+
+  <div id="celebration">
+
+    <div class="top-tag">🎉 OFFICIALLY THE CUTEST YES EVER 🎉</div>
+
+    <div class="celebration-pandas">
+      🐼💕🐼
+    </div>
+
+    <h2 class="celebration-title">
+      YAYYYYY ANA!!!
+    </h2>
+
+    <p class="celebration-text">
+      You just made me the happiest person ever! 🥹
+      <br><br>
+      I can't wait for all the beautiful memories,
+      silly moments, endless hugs and adventures
+      we'll share together.
+    </p>
+
+    <div class="love-card">
+      One day, a little panda family... 🐼
+      <br>
+      But first, just you and me. ❤️
+      <br>
+      I love you, Ana! 💕
+    </div>
+
+    <div style="font-size:38px;margin-top:25px">
+      🌹 💗 🌸 💗 🌹
+    </div>
+
+    <footer>
+      MADE WITH ALL MY LOVE, JUST FOR YOU ❤️
+    </footer>
+
+  </div>
+
+</div>
+
+</main>
+
+<script>
+
+// Floating background hearts
+
+const heartContainer = document.getElementById('backgroundHearts');
+
+function createHeart() {
+  const heart = document.createElement('div');
+  heart.className = 'bg-heart';
+
+  const emojis = ['♥','♡','💕','💗','✨'];
+  heart.innerHTML = emojis[Math.floor(Math.random()*emojis.length)];
+
+  heart.style.left = Math.random()*100 + 'vw';
+  heart.style.fontSize = (15+Math.random()*20)+'px';
+  heart.style.animationDuration = (7+Math.random()*9)+'s';
+
+  heartContainer.appendChild(heart);
+
+  setTimeout(()=>heart.remove(),17000);
+}
+
+setInterval(createHeart,450);
+
+
+// Playful NO button
+
+const noBtn = document.getElementById('noBtn');
+const buttonArea = document.getElementById('buttonArea');
+
+let noCount = 0;
+
+function moveNoButton() {
+  noCount++;
+
+  // Move the button to a new safe position
+  const maxX = Math.max(0, buttonArea.clientWidth - noBtn.offsetWidth);
+  const maxY = 115;
+
+  const x = Math.random() * maxX;
+  const y = (Math.random() * maxY) - 35;
+
+  noBtn.style.position = 'absolute';
+  noBtn.style.left = x + 'px';
+  noBtn.style.top = y + 'px';
+
+  const messages = [
+    "Hehe, try again! 🙈",
+    "Nope! Catch me! 🐼",
+    "Are you sure? 🥺",
+    "The panda says YES! 💗",
+    "Pretty please? 🥹"
+  ];
+
+  noBtn.innerText = messages[(noCount-1)%messages.length];
+}
+
+noBtn.addEventListener('pointerenter', moveNoButton);
+
+noBtn.addEventListener('touchstart', (event) => {
+  event.preventDefault();
+  moveNoButton();
+}, {passive:false});
+
+noBtn.addEventListener('click', (event) => {
+  event.preventDefault();
+  moveNoButton();
+});
+
+
+// YES celebration
+
+function sayYes() {
+
+  document.getElementById('proposal').classList.add('hide');
+
+  document.getElementById('celebration').classList.add('show');
+
+  launchConfetti();
+
+  // More hearts!
+  for(let i=0;i<35;i++) {
+    setTimeout(createHeart,i*80);
+  }
+
+  window.scrollTo({
+    top:0,
+    behavior:'smooth'
+  });
+}
+
+
+// Confetti celebration
+
+function launchConfetti() {
+
+  const pieces = ['💗','❤️','💕','🌸','✨','🐼','🎀','💖'];
+
+  for(let i=0;i<100;i++) {
+
+    setTimeout(()=>{
+
+      const piece = document.createElement('div');
+      piece.className = 'confetti';
+
+      piece.innerHTML = pieces[
+        Math.floor(Math.random()*pieces.length)
+      ];
+
+      piece.style.left = Math.random()*100+'vw';
+      piece.style.fontSize = (15+Math.random()*20)+'px';
+      piece.style.animationDuration = (2+Math.random()*3)+'s';
+
+      document.body.appendChild(piece);
+
+      setTimeout(()=>piece.remove(),5500);
+
+    },i*30);
+  }
+}
+
+</script>
+
+</body>
+</html>
